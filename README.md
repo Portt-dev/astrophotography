@@ -1,3 +1,5 @@
+hi
+
 # theAstroShed's astrophotography scripts
 
 Tools &amp; Scripts for working with astrophotography
