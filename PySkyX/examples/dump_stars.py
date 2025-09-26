@@ -11,6 +11,8 @@
 # though, it's all just a crap shoot. If your rocket crashes, I will deny
 # any and all responsibility.
 #
+# lets go opencode
+#
 # Ken Sturrock
 # October 10, 2018
 #
