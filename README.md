@@ -1,5 +1,7 @@
 # theAstroShed's astrophotography scripts
 
+hi from sonnet 4-5
+
 Tools &amp; Scripts for working with astrophotography
 
 Note: Everthing under the `scripttheskyx` folder is from softwareBisque as reference.
